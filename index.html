@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>你的名字 - 个人主页</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; margin: 0; padding: 0; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); min-height: 100vh; }
+        .container { max-width: 800px; margin: 0 auto; padding: 60px 20px; color: white; text-align: center; }
+        h1 { font-size: 3.5em; margin: 0 0 20px; text-shadow: 2px 2px 4px rgba(0,0,0,0.3); }
+        .subtitle { font-size: 1.5em; margin-bottom: 40px; opacity: 0.9; }
+        .links { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; margin: 40px 0; }
+        .btn { background: rgba(255,255,255,0.2); padding: 12px 24px; border-radius: 50px; text-decoration: none; color: white; backdrop-filter: blur(10px); transition: all 0.3s; border: 1px solid rgba(255,255,255,0.3); }
+        .btn:hover { background: rgba(255,255,255,0.3); transform: translateY(-2px); }
+        .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 20px; margin-top: 40px; }
+        .skill-tag { background: rgba(255,255,255,0.1); padding: 8px 16px; border-radius: 20px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>👋 你好，我是 [你的名字]</h1>
+        <p class="subtitle">前端工程师 | 独立开发者 | 开源爱好者</p>
+        
+        <div class="links">
+            <a href="mailto:your@email.com" class="btn">📧 邮件</a>
+            <a href="https://github.com/你的用户名" class="btn">🐙 GitHub</a>
+            <a href="https://linkedin.com/in/你的用户名" class="btn">💼 LinkedIn</a>
+            <a href="#projects" class="btn">📂 项目</a>
+        </div>
+        
+        <div class="skills">
+            <div class="skill-tag">JavaScript</div>
+            <div class="skill-tag">React</div>
+            <div class="skill-tag">Node.js</div>
+            <div class="skill-tag">Python</div>
+            <div class="skill-tag">Docker</div>
+        </div>
+    </div>
+</body>
+</html>
